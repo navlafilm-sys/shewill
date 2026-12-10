@@ -31,6 +31,9 @@ header{text-align:center;padding-bottom:28px;border-bottom:1px solid var(--ink)}
 .links a span{flex:1}
 .links a:after{content:"↗";color:var(--mute)}
 .empty{text-align:center;color:var(--mute);padding:40px 0;font-family:"Noto Serif KR",serif}
+.doc .body{white-space:pre-wrap;font-size:15px;line-height:1.85;margin-top:22px;word-break:keep-all;overflow-wrap:anywhere}
+.doc .links{margin-top:26px}
+.back{display:block;text-align:center;margin-top:28px;font-size:11px;letter-spacing:.2em;color:var(--ink);text-decoration:none}
 footer{margin-top:40px;text-align:center;font-family:"Cormorant Garamond",serif;color:var(--mute);letter-spacing:.2em;font-size:12px}
 </style>
 </head>
@@ -53,6 +56,15 @@ footer{margin-top:40px;text-align:center;font-family:"Cormorant Garamond",serif;
   try{d=await (await fetch('links.json?v='+Date.now(),{cache:'no-store'})).json();}catch(e){list.innerHTML='<div class="empty">잠시 뒤 다시 열어 주세요.</div>';return;}
   const today=new Date(Date.now()+9*3600e3).toISOString().slice(0,10);
   const all=new URLSearchParams(location.search).has('all');
+  const no=parseInt(new URLSearchParams(location.search).get('no'),10);
+  const it=d.issues.find(x=>x.no===no);
+  if(it){
+    const clean=s=>s.replace(/[\p{Extended_Pictographic}️]/gu,'').trim();
+    document.title=(it.gift||clean(it.title))+' · SHEWILL';
+    document.querySelector('.note').remove();document.getElementById('q').remove();
+    list.innerHTML='<article class="post doc"><div class="meta"><span>No. '+it.no+'</span><span>'+esc(it.date.slice(5).replace('-','.'))+'</span></div><h2 class="t">'+esc(clean(it.title))+'</h2>'+(it.gift?'<p class="kw"><small>FOR YOU</small><b>'+esc(it.gift)+'</b></p>':'')+'<div class="body">'+esc(it.body)+'</div>'+(it.items.length?'<div class="links">'+it.items.map(i=>'<a href="'+esc(i.url)+'" target="_blank" rel="noopener'+(i.aff?' sponsored':'')+'"><i>'+(i.type==='책'?'BOOK':'TALK')+'</i><span>'+esc(i.label)+'</span></a>').join('')+'</div>':'')+'</article><a class="back" href="./">다른 글 보기</a>';
+    return;
+  }
   const open=d.issues.filter(x=>all||x.date<=today).sort((a,b)=>b.date.localeCompare(a.date)||b.no-a.no);
   const draw=q=>{
     const r=open.filter(x=>!q||(x.title+x.keyword+x.gift+x.items.map(i=>i.label).join(' ')).includes(q));
