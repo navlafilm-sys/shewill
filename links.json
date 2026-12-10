@@ -1,0 +1,1175 @@
+{
+ "updated": "2026-12-10",
+ "social": [
+  {
+   "label": "instagram",
+   "url": "https://www.instagram.com/shewill.mag/"
+  }
+ ],
+ "issues": [
+  {
+   "no": 103,
+   "date": "2026-12-15",
+   "kind": "캐러셀",
+   "title": "혼자 일하는 여자라면 이 5권은 꼭 📚",
+   "keyword": "1인",
+   "gift": "5권 한 줄 요약",
+   "items": []
+  },
+  {
+   "no": 163,
+   "date": "2026-12-15",
+   "kind": "릴스",
+   "title": "노벨상 받은 한강이 8살 일기장에서 찾은 것",
+   "keyword": "빛과실",
+   "gift": "한강 읽는 순서",
+   "items": []
+  },
+  {
+   "no": 102,
+   "date": "2026-12-16",
+   "kind": "릴스",
+   "title": "빚 10억에서 연매출 4000억까지 💸",
+   "keyword": "켈리",
+   "gift": "켈리 최 이야기 정리본과 성공 비결 세 가지",
+   "items": []
+  },
+  {
+   "no": 142,
+   "date": "2026-12-16",
+   "kind": "캐러셀",
+   "title": "연말 병원 대기 길어지기 전에 이것만 확인해요 🩺",
+   "keyword": "검진",
+   "gift": "검진 전 체크리스트",
+   "items": []
+  },
+  {
+   "no": 105,
+   "date": "2026-12-17",
+   "kind": "캐러셀",
+   "title": "여자가 쓴 일과 인생 책 5권 📚",
+   "keyword": "언니",
+   "gift": "5권 한 줄 요약",
+   "items": []
+  },
+  {
+   "no": 132,
+   "date": "2026-12-17",
+   "kind": "릴스",
+   "title": "300만 원 김치 공장에서 누적 매출 3100억까지 홍진경",
+   "keyword": "김치",
+   "gift": "홍진경 김치 사업 정리본",
+   "items": []
+  },
+  {
+   "no": 104,
+   "date": "2026-12-18",
+   "kind": "릴스",
+   "title": "70대에 시작해서 구글 CEO를 만난 할머니 🎥",
+   "keyword": "막례",
+   "gift": "박막례 할머니 이야기 정리본",
+   "items": []
+  },
+  {
+   "no": 195,
+   "date": "2026-12-18",
+   "kind": "캐러셀",
+   "title": "노벨문학상을 받은 여성 작가 5명 🏅",
+   "keyword": "노벨",
+   "gift": "노벨 여성 작가 입문 책",
+   "items": []
+  },
+  {
+   "no": 106,
+   "date": "2026-12-19",
+   "kind": "릴스",
+   "title": "강의 0건, 직원 20명. 그때 김미경이 한 일 📚",
+   "keyword": "리부트",
+   "gift": "김미경의 리부트 4가지 공식 정리본",
+   "items": []
+  },
+  {
+   "no": 145,
+   "date": "2026-12-19",
+   "kind": "캐러셀",
+   "title": "추워서 밖에 나가기 싫을 때 제일 좋은 데이트 코스 🖼️",
+   "keyword": "전시",
+   "gift": "겨울 전시 리스트",
+   "items": []
+  },
+  {
+   "no": 107,
+   "date": "2026-12-20",
+   "kind": "캐러셀",
+   "title": "돈 공부 처음이면 이 순서로 읽으세요 💸",
+   "keyword": "순서",
+   "gift": "5권 한 줄 요약",
+   "items": []
+  },
+  {
+   "no": 165,
+   "date": "2026-12-20",
+   "kind": "릴스",
+   "title": "스트레스가 나쁜 게 아니라 나쁘다고 믿는 게 문제",
+   "keyword": "스트레스",
+   "gift": "스트레스 다루는 3문장",
+   "items": [
+    {
+     "type": "강연",
+     "label": "How to make stress your friend",
+     "url": "https://www.ted.com/search?q=How%20to%20make%20stress%20your%20friend",
+     "aff": false
+    }
+   ]
+  },
+  {
+   "no": 108,
+   "date": "2026-12-21",
+   "kind": "릴스",
+   "title": "말 대신 스크랩북 한 권 정샘물이 기회를 잡은 법",
+   "keyword": "샘물",
+   "gift": "정샘물 이야기 정리본",
+   "items": []
+  },
+  {
+   "no": 109,
+   "date": "2026-12-21",
+   "kind": "캐러셀",
+   "title": "일 잘하는 여자들 책장에 꼭 있는 5권 📚",
+   "keyword": "일잘",
+   "gift": "5권 한 줄 요약",
+   "items": []
+  },
+  {
+   "no": 110,
+   "date": "2026-12-22",
+   "kind": "릴스",
+   "title": "억대 연봉 버리고 마켓컬리를 만든 김슬아",
+   "keyword": "컬리",
+   "gift": "김슬아 대표의 일하는 원칙 정리본",
+   "items": []
+  },
+  {
+   "no": 111,
+   "date": "2026-12-22",
+   "kind": "캐러셀",
+   "title": "내 브랜드 키우고 싶다면 이 5권 📚",
+   "keyword": "브랜드",
+   "gift": "5권 한 줄 요약",
+   "items": []
+  },
+  {
+   "no": 112,
+   "date": "2026-12-23",
+   "kind": "릴스",
+   "title": "밀라노 할머니 밀라논나가 젊은 세대의 멘토가 된 이유",
+   "keyword": "논나",
+   "gift": "밀라논나 이야기 정리본",
+   "items": []
+  },
+  {
+   "no": 113,
+   "date": "2026-12-23",
+   "kind": "캐러셀",
+   "title": "투자 공부 시작하는 여자라면 이 5권부터 📚",
+   "keyword": "투자",
+   "gift": "5권 한 줄 요약",
+   "items": []
+  },
+  {
+   "no": 114,
+   "date": "2026-12-24",
+   "kind": "릴스",
+   "title": "경단녀와 취준생이 빵집 사장이 된 이야기",
+   "keyword": "빵집",
+   "gift": "미나리 빵집 창업 정리본",
+   "items": []
+  },
+  {
+   "no": 196,
+   "date": "2026-12-24",
+   "kind": "캐러셀",
+   "title": "'작은 아씨들'은 사실 돈을 벌려고 쓴 책이에요 💰",
+   "keyword": "작은아씨들",
+   "gift": "내 작업 권리 지키기 3",
+   "items": []
+  },
+  {
+   "no": 117,
+   "date": "2026-12-25",
+   "kind": "캐러셀",
+   "title": "늦었다고 생각될 때 읽는 여자들의 책 5권 📚",
+   "keyword": "용기",
+   "gift": "5권 한 줄 요약",
+   "items": []
+  },
+  {
+   "no": 174,
+   "date": "2026-12-25",
+   "kind": "릴스",
+   "title": "일만 하던 사람이 1년 동안 '네'만 했더니",
+   "keyword": "놀이",
+   "gift": "'네'의 해 시작하기",
+   "items": [
+    {
+     "type": "강연",
+     "label": "My year of saying yes to everything",
+     "url": "https://www.ted.com/search?q=My%20year%20of%20saying%20yes%20to%20everything",
+     "aff": false
+    },
+    {
+     "type": "책",
+     "label": "Year of Yes",
+     "url": "https://search.kyobobook.co.kr/search?keyword=Year%20of%20Yes",
+     "aff": false
+    }
+   ]
+  },
+  {
+   "no": 116,
+   "date": "2026-12-26",
+   "kind": "릴스",
+   "title": "두려워서 사업을 시작한 엄마",
+   "keyword": "두려움",
+   "gift": "이혜민 대표 이야기와 창업 팁 정리본",
+   "items": []
+  },
+  {
+   "no": 160,
+   "date": "2026-12-26",
+   "kind": "캐러셀",
+   "title": "올해 서점들이 고른 여성 작가들의 책 📖",
+   "keyword": "올해책",
+   "gift": "2026 화제의 책 목록",
+   "items": []
+  },
+  {
+   "no": 118,
+   "date": "2026-12-27",
+   "kind": "릴스",
+   "title": "25만 원으로 시작해 매출 1500억 회사를 만든 엄마",
+   "keyword": "캐리",
+   "gift": "이은정 대표 이야기 정리본",
+   "items": []
+  },
+  {
+   "no": 119,
+   "date": "2026-12-27",
+   "kind": "캐러셀",
+   "title": "새해 시간 관리는 이 5권으로 📚",
+   "keyword": "시간",
+   "gift": "5권 한 줄 요약",
+   "items": []
+  },
+  {
+   "no": 120,
+   "date": "2026-12-28",
+   "kind": "릴스",
+   "title": "하루 매출 10만 원에서 매장 매출 세계 1위까지",
+   "keyword": "러쉬",
+   "gift": "러쉬코리아 우미령 대표 이야기 정리본",
+   "items": []
+  },
+  {
+   "no": 201,
+   "date": "2026-12-28",
+   "kind": "캐러셀",
+   "title": "새해 목표, 올해는 2월에도 살아 있게 🎯",
+   "keyword": "WOOP",
+   "gift": "WOOP 빈칸 양식",
+   "items": [
+    {
+     "type": "책",
+     "label": "Rethinking Positive Thinking",
+     "url": "https://search.kyobobook.co.kr/search?keyword=Rethinking%20Positive%20Thinking",
+     "aff": false
+    }
+   ]
+  },
+  {
+   "no": 121,
+   "date": "2026-12-29",
+   "kind": "캐러셀",
+   "title": "늦었다고 생각할 때 다시 시작한 여자들 ✨",
+   "keyword": "시작",
+   "gift": "5명이 남긴 한마디 모음",
+   "items": []
+  },
+  {
+   "no": 176,
+   "date": "2026-12-29",
+   "kind": "릴스",
+   "title": "우리 80%가 가진 뇌의 착각",
+   "keyword": "낙관",
+   "gift": "낙관+낙하산 계획법",
+   "items": [
+    {
+     "type": "강연",
+     "label": "The optimism bias",
+     "url": "https://www.ted.com/search?q=The%20optimism%20bias",
+     "aff": false
+    },
+    {
+     "type": "책",
+     "label": "The Optimism Bias",
+     "url": "https://search.kyobobook.co.kr/search?keyword=The%20Optimism%20Bias",
+     "aff": false
+    }
+   ]
+  },
+  {
+   "no": 122,
+   "date": "2026-12-30",
+   "kind": "릴스",
+   "title": "준오헤어 대표가 아직도 학습지를 푸는 이유",
+   "keyword": "루틴",
+   "gift": "강윤선 대표의 하루 루틴 정리본",
+   "items": []
+  },
+  {
+   "no": 125,
+   "date": "2026-12-30",
+   "kind": "캐러셀",
+   "title": "내 가게, 내 회사 차리기 전에 이 5권 📚",
+   "keyword": "창업",
+   "gift": "5권 한 줄 요약",
+   "items": []
+  },
+  {
+   "no": 124,
+   "date": "2026-12-31",
+   "kind": "릴스",
+   "title": "4평 카페에서 세계 1위 바리스타까지",
+   "keyword": "커피",
+   "gift": "전주연 대표 이야기 정리본",
+   "items": []
+  },
+  {
+   "no": 182,
+   "date": "2026-12-31",
+   "kind": "캐러셀",
+   "title": "손님은 모든 순간을 기억하지 않아요 🧠",
+   "keyword": "피크엔드",
+   "gift": "피크엔드 체크리스트",
+   "items": []
+  },
+  {
+   "no": 101,
+   "date": "2027-01-01",
+   "kind": "캐러셀",
+   "title": "여자들아, 2027년엔 이 책 5권만 읽자 📚",
+   "keyword": "책",
+   "gift": "5권 한 줄 요약",
+   "items": []
+  },
+  {
+   "no": 126,
+   "date": "2027-01-01",
+   "kind": "릴스",
+   "title": "은퇴 후 두려움 대신 사업가가 된 박세리",
+   "keyword": "세리",
+   "gift": "박세리 인생 2막 정리본",
+   "items": []
+  },
+  {
+   "no": 130,
+   "date": "2027-01-02",
+   "kind": "릴스",
+   "title": "카카오벤처스 정신아가 창업자에게 하는 말",
+   "keyword": "솔직",
+   "gift": "정신아 대표가 창업자에게 하는 말 정리본",
+   "items": []
+  },
+  {
+   "no": 189,
+   "date": "2027-01-02",
+   "kind": "캐러셀",
+   "title": "21일 만에 습관이 된다는 말, 연구와 달라요 📆",
+   "keyword": "66일",
+   "gift": "66일 습관 체크표",
+   "items": []
+  },
+  {
+   "no": 127,
+   "date": "2027-01-03",
+   "kind": "캐러셀",
+   "title": "엄마가 된 뒤 창업한 여자들 ✨",
+   "keyword": "엄마",
+   "gift": "4명이 남긴 한마디 모음",
+   "items": []
+  },
+  {
+   "no": 180,
+   "date": "2027-01-03",
+   "kind": "릴스",
+   "title": "'시간이 없어'가 아니라 중요하지 않을 뿐",
+   "keyword": "168",
+   "gift": "168시간 계획표",
+   "items": [
+    {
+     "type": "강연",
+     "label": "How to gain control of your free time",
+     "url": "https://www.ted.com/search?q=How%20to%20gain%20control%20of%20your%20free%20time",
+     "aff": false
+    },
+    {
+     "type": "책",
+     "label": "168 Hours",
+     "url": "https://search.kyobobook.co.kr/search?keyword=168%20Hours",
+     "aff": false
+    }
+   ]
+  },
+  {
+   "no": 131,
+   "date": "2027-01-04",
+   "kind": "릴스",
+   "title": "3평 토스트 가게를 바꾼 여학생의 한마디",
+   "keyword": "소스",
+   "gift": "김하경 대표 이야기 정리본",
+   "items": []
+  },
+  {
+   "no": 188,
+   "date": "2027-01-04",
+   "kind": "캐러셀",
+   "title": "이번엔 금방 끝날 줄 알았는데 또 밀렸나요? 📅",
+   "keyword": "계획오류",
+   "gift": "계획 오류 막는 법 3",
+   "items": []
+  },
+  {
+   "no": 129,
+   "date": "2027-01-05",
+   "kind": "캐러셀",
+   "title": "경제적 자유 꿈꾼다면 이 5권 📚",
+   "keyword": "자유",
+   "gift": "5권 한 줄 요약",
+   "items": []
+  },
+  {
+   "no": 133,
+   "date": "2027-01-05",
+   "kind": "릴스",
+   "title": "돈 되는 광고를 내려놓은 이효리의 이유",
+   "keyword": "광고",
+   "gift": "이효리 편 생각 노트",
+   "items": []
+  },
+  {
+   "no": 134,
+   "date": "2027-01-06",
+   "kind": "릴스",
+   "title": "개그우먼에서 대표로 송은이가 지킨 원칙",
+   "keyword": "비보",
+   "gift": "송은이 대표 원칙 정리본",
+   "items": []
+  },
+  {
+   "no": 143,
+   "date": "2027-01-06",
+   "kind": "캐러셀",
+   "title": "헬스장 등록만 몇 번째인지 모르겠다면 기준부터 알고 가요 🏋️‍♀️",
+   "keyword": "근력",
+   "gift": "주 2회 근력 루틴",
+   "items": []
+  },
+  {
+   "no": 135,
+   "date": "2027-01-07",
+   "kind": "릴스",
+   "title": "새 앨범 없이 억만장자 리한나의 펜티 뷰티",
+   "keyword": "펜티",
+   "gift": "리한나 펜티 뷰티 정리본",
+   "items": []
+  },
+  {
+   "no": 138,
+   "date": "2027-01-07",
+   "kind": "캐러셀",
+   "title": "브랜드를 직접 운영하는 여자들 ✨",
+   "keyword": "브랜드",
+   "gift": "다섯 대표가 첫 제품을 만든 방법 정리본",
+   "items": []
+  },
+  {
+   "no": 136,
+   "date": "2027-01-08",
+   "kind": "릴스",
+   "title": "투자자들이 이해 못 한 회사 캔바 멜라니 퍼킨스",
+   "keyword": "캔바",
+   "gift": "멜라니 퍼킨스 거절 버티기 정리본",
+   "items": []
+  },
+  {
+   "no": 200,
+   "date": "2027-01-08",
+   "kind": "캐러셀",
+   "title": "내 돈이 두 배 되려면 몇 년이 걸릴까요? ⏳",
+   "keyword": "72",
+   "gift": "72의 법칙 표",
+   "items": []
+  },
+  {
+   "no": 139,
+   "date": "2027-01-09",
+   "kind": "릴스",
+   "title": "고딩 때 지하상가에서 본 감독이랑 20년 일하게 된 작가",
+   "keyword": "성덕",
+   "gift": "정서경 작가 정주행 리스트",
+   "items": []
+  },
+  {
+   "no": 194,
+   "date": "2027-01-09",
+   "kind": "캐러셀",
+   "title": "'여자는 원래 그래'라는 말, 정말 원래일까요? 📖",
+   "keyword": "보부아르",
+   "gift": "보부아르 입문",
+   "items": []
+  },
+  {
+   "no": 140,
+   "date": "2027-01-10",
+   "kind": "릴스",
+   "title": "친구가 떠밀어 낸 책 3시간 만에 완판",
+   "keyword": "완판",
+   "gift": "두 작가가 말한 글 시작법 정리본",
+   "items": []
+  },
+  {
+   "no": 152,
+   "date": "2027-01-10",
+   "kind": "캐러셀",
+   "title": "AI는 남자들이 더 쓴다는 거, 숫자로 나왔어요 🤖",
+   "keyword": "AI시작",
+   "gift": "AI 처음 쓰는 사람 가이드",
+   "items": []
+  },
+  {
+   "no": 141,
+   "date": "2027-01-11",
+   "kind": "릴스",
+   "title": "\"1쇄 찍고 조용히 잊혀지고 싶지 않으면…\"",
+   "keyword": "실리",
+   "gift": "의미+실리 체크리스트",
+   "items": []
+  },
+  {
+   "no": 187,
+   "date": "2027-01-11",
+   "kind": "캐러셀",
+   "title": "첫 릴스 올리기 무서운가요? 🔦",
+   "keyword": "스포트라이트",
+   "gift": "첫 시작 체크 3",
+   "items": []
+  },
+  {
+   "no": 153,
+   "date": "2027-01-12",
+   "kind": "캐러셀",
+   "title": "일 잘하는 사람들은 이미 이렇게 써요 💻",
+   "keyword": "AI업무",
+   "gift": "바로 복사해 쓰는 AI 문장 5개",
+   "items": []
+  },
+  {
+   "no": 164,
+   "date": "2027-01-12",
+   "kind": "릴스",
+   "title": "\"서른은 새로운 스무 살\" 아니라는 심리학자",
+   "keyword": "20대",
+   "gift": "20대 체크리스트 3",
+   "items": [
+    {
+     "type": "강연",
+     "label": "Why 30 is not the new 20",
+     "url": "https://www.ted.com/search?q=Why%2030%20is%20not%20the%20new%2020",
+     "aff": false
+    },
+    {
+     "type": "책",
+     "label": "The Defining Decade",
+     "url": "https://search.kyobobook.co.kr/search?keyword=The%20Defining%20Decade",
+     "aff": false
+    }
+   ]
+  },
+  {
+   "no": 147,
+   "date": "2027-01-13",
+   "kind": "캐러셀",
+   "title": "연말정산 그냥 회사가 알아서 하는 줄 알았다면 🧾",
+   "keyword": "연말정산",
+   "gift": "연말정산 준비물",
+   "items": []
+  },
+  {
+   "no": 149,
+   "date": "2027-01-13",
+   "kind": "릴스",
+   "title": "AI가 내 얼굴을 못 알아봤다 흰 마스크를 쓰기 전까지",
+   "keyword": "AI",
+   "gift": "조이 부올라미니 더 보기",
+   "items": [
+    {
+     "type": "강연",
+     "label": "How I",
+     "url": "https://www.ted.com/search?q=How%20I",
+     "aff": false
+    },
+    {
+     "type": "책",
+     "label": "Unmasking AI",
+     "url": "https://search.kyobobook.co.kr/search?keyword=Unmasking%20AI",
+     "aff": false
+    }
+   ]
+  },
+  {
+   "no": 150,
+   "date": "2027-01-14",
+   "kind": "릴스",
+   "title": "영문학 전공자가 AI 회사를 공동 창업하기까지",
+   "keyword": "질문",
+   "gift": "문과생 AI 시작 가이드",
+   "items": []
+  },
+  {
+   "no": 157,
+   "date": "2027-01-14",
+   "kind": "캐러셀",
+   "title": "이름을 숨기고도 고전을 남긴 여자들 📚",
+   "keyword": "고전",
+   "gift": "고전 입문 순서",
+   "items": []
+  },
+  {
+   "no": 146,
+   "date": "2027-01-15",
+   "kind": "캐러셀",
+   "title": "연말 약속 많을수록 잠부터 줄이죠 🌙",
+   "keyword": "수면",
+   "gift": "7시간 잠 루틴",
+   "items": []
+  },
+  {
+   "no": 151,
+   "date": "2027-01-15",
+   "kind": "릴스",
+   "title": "AMD CEO 리사 수가 받은 최고의 조언",
+   "keyword": "조언",
+   "gift": "리사 수 연설 핵심 정리본",
+   "items": []
+  },
+  {
+   "no": 154,
+   "date": "2027-01-16",
+   "kind": "릴스",
+   "title": "15살에 아빠를 잃고 괜찮은 척의 달인이 됐다",
+   "keyword": "감정",
+   "gift": "감정 이름 붙이기 연습",
+   "items": [
+    {
+     "type": "강연",
+     "label": "The gift and power of emotional courage",
+     "url": "https://www.ted.com/search?q=The%20gift%20and%20power%20of%20emotional%20courage",
+     "aff": false
+    }
+   ]
+  },
+  {
+   "no": 159,
+   "date": "2027-01-16",
+   "kind": "캐러셀",
+   "title": "성과를 내도 '언젠가 들킬 거야' 싶다면 🎭",
+   "keyword": "가면",
+   "gift": "가면 증후군 다루는 5가지",
+   "items": []
+  },
+  {
+   "no": 123,
+   "date": "2027-01-17",
+   "kind": "캐러셀",
+   "title": "월급으로 부자 된 사람들이 읽은 책 5권 📚",
+   "keyword": "월급",
+   "gift": "5권 한 줄 요약",
+   "items": []
+  },
+  {
+   "no": 155,
+   "date": "2027-01-17",
+   "kind": "릴스",
+   "title": "IQ도 외모도 아니었다 성공을 가른 한 가지",
+   "keyword": "그릿",
+   "gift": "그릿 키우는 4단계",
+   "items": [
+    {
+     "type": "강연",
+     "label": "Grit: the power of passion and perseverance",
+     "url": "https://www.ted.com/search?q=Grit%3A%20the%20power%20of%20passion%20and%20perseverance",
+     "aff": false
+    },
+    {
+     "type": "책",
+     "label": "그릿",
+     "url": "https://search.kyobobook.co.kr/search?keyword=%EA%B7%B8%EB%A6%BF",
+     "aff": false
+    }
+   ]
+  },
+  {
+   "no": 156,
+   "date": "2027-01-18",
+   "kind": "릴스",
+   "title": "심리치료사가 말하는 내 이야기 고쳐 쓰기",
+   "keyword": "이야기",
+   "gift": "내 이야기 편집 질문 4개",
+   "items": [
+    {
+     "type": "강연",
+     "label": "How changing your story can change your life",
+     "url": "https://www.ted.com/search?q=How%20changing%20your%20story%20can%20change%20your%20life",
+     "aff": false
+    }
+   ]
+  },
+  {
+   "no": 183,
+   "date": "2027-01-18",
+   "kind": "캐러셀",
+   "title": "10만 원 줍는 기쁨보다 10만 원 잃는 아픔이 더 커요 💸",
+   "keyword": "손실",
+   "gift": "손실 회피 체크 5",
+   "items": []
+  },
+  {
+   "no": 161,
+   "date": "2027-01-19",
+   "kind": "릴스",
+   "title": "6년 연구 끝에 찾은 행복한 사람들의 공통점",
+   "keyword": "충분",
+   "gift": "'나는 충분하다' 연습 4가지",
+   "items": [
+    {
+     "type": "강연",
+     "label": "The Power of Vulnerability",
+     "url": "https://www.ted.com/search?q=The%20Power%20of%20Vulnerability",
+     "aff": false
+    }
+   ]
+  },
+  {
+   "no": 184,
+   "date": "2027-01-19",
+   "kind": "캐러셀",
+   "title": "가격은 숫자가 아니라 '처음 본 숫자'와 비교해서 정해져요 ⚓",
+   "keyword": "앵커",
+   "gift": "앵커링 쓰는 법 4",
+   "items": []
+  },
+  {
+   "no": 162,
+   "date": "2027-01-20",
+   "kind": "릴스",
+   "title": "7살 때 쓴 소설 주인공은 모두 파란 눈이었다",
+   "keyword": "이야기",
+   "gift": "아디치에 읽는 순서",
+   "items": []
+  },
+  {
+   "no": 185,
+   "date": "2027-01-20",
+   "kind": "캐러셀",
+   "title": "끝내지 못한 일이 자꾸 머릿속에 맴돈다면 🌀",
+   "keyword": "미완성",
+   "gift": "자이가르닉 활용 3",
+   "items": []
+  },
+  {
+   "no": 168,
+   "date": "2027-01-21",
+   "kind": "릴스",
+   "title": "\"나는 여기 있을 사람이 아니야\" 가면 증후군을 넘은 법",
+   "keyword": "될때까지",
+   "gift": "가면 증후군 넘는 3가지",
+   "items": [
+    {
+     "type": "강연",
+     "label": "Your body language may shape who you are",
+     "url": "https://www.ted.com/search?q=Your%20body%20language%20may%20shape%20who%20you%20are",
+     "aff": false
+    },
+    {
+     "type": "책",
+     "label": "프레즌스",
+     "url": "https://search.kyobobook.co.kr/search?keyword=%ED%94%84%EB%A0%88%EC%A6%8C%EC%8A%A4",
+     "aff": false
+    }
+   ]
+  },
+  {
+   "no": 186,
+   "date": "2027-01-21",
+   "kind": "캐러셀",
+   "title": "처음엔 별로였는데 자꾸 보니 좋아진 적 있죠? 👀",
+   "keyword": "노출",
+   "gift": "꾸준히 보이는 법 4",
+   "items": []
+  },
+  {
+   "no": 169,
+   "date": "2027-01-22",
+   "kind": "릴스",
+   "title": "AI에게 세상 보는 법을 가르친 여자",
+   "keyword": "이미지넷",
+   "gift": "AI 처음 공부 순서",
+   "items": [
+    {
+     "type": "책",
+     "label": "The Worlds I See",
+     "url": "https://search.kyobobook.co.kr/search?keyword=The%20Worlds%20I%20See",
+     "aff": false
+    },
+    {
+     "type": "강연",
+     "label": "How we teach computers to understand pictures",
+     "url": "https://www.ted.com/search?q=How%20we%20teach%20computers%20to%20understand%20pictures",
+     "aff": false
+    }
+   ]
+  },
+  {
+   "no": 192,
+   "date": "2027-01-22",
+   "kind": "캐러셀",
+   "title": "마흔에 첫 소설을 쓴 작가가 있어요 📚",
+   "keyword": "박완서",
+   "gift": "박완서 입문 순서",
+   "items": []
+  },
+  {
+   "no": 170,
+   "date": "2027-01-23",
+   "kind": "릴스",
+   "title": "대박 난 다음 책이 무섭다면",
+   "keyword": "창작",
+   "gift": "창작 슬럼프 3문장",
+   "items": [
+    {
+     "type": "강연",
+     "label": "Your elusive creative genius",
+     "url": "https://www.ted.com/search?q=Your%20elusive%20creative%20genius",
+     "aff": false
+    },
+    {
+     "type": "책",
+     "label": "빅 매직",
+     "url": "https://search.kyobobook.co.kr/search?keyword=%EB%B9%85%20%EB%A7%A4%EC%A7%81",
+     "aff": false
+    }
+   ]
+  },
+  {
+   "no": 190,
+   "date": "2027-01-23",
+   "kind": "캐러셀",
+   "title": "상품이 많을수록 더 팔릴 것 같죠? 🍓",
+   "keyword": "잼",
+   "gift": "고르기 쉬운 가게 만들기 4",
+   "items": []
+  },
+  {
+   "no": 173,
+   "date": "2027-01-24",
+   "kind": "릴스",
+   "title": "회복력 연구자가 가장 힘든 날 쓴 3가지",
+   "keyword": "회복력",
+   "gift": "회복력 3질문 카드",
+   "items": [
+    {
+     "type": "강연",
+     "label": "The three secrets of resilient people",
+     "url": "https://www.ted.com/search?q=The%20three%20secrets%20of%20resilient%20people",
+     "aff": false
+    },
+    {
+     "type": "책",
+     "label": "Resilient Grieving",
+     "url": "https://search.kyobobook.co.kr/search?keyword=Resilient%20Grieving",
+     "aff": false
+    }
+   ]
+  },
+  {
+   "no": 197,
+   "date": "2027-01-24",
+   "kind": "캐러셀",
+   "title": "컴퓨터가 생기기 100년 전, 프로그램을 쓴 여자 💻",
+   "keyword": "에이다",
+   "gift": "에이다처럼 AI 시작하기",
+   "items": []
+  },
+  {
+   "no": 158,
+   "date": "2027-01-25",
+   "kind": "캐러셀",
+   "title": "100년 전 울프가 한 말이 지금 더 맞아요 💸",
+   "keyword": "자기만의방",
+   "gift": "'자기만의 방' 만드는 체크리스트",
+   "items": []
+  },
+  {
+   "no": 175,
+   "date": "2027-01-25",
+   "kind": "릴스",
+   "title": "내가 맞다고 믿는 진짜 이유",
+   "keyword": "정찰병",
+   "gift": "정찰병 질문 3",
+   "items": [
+    {
+     "type": "강연",
+     "label": "Why you think you",
+     "url": "https://www.ted.com/search?q=Why%20you%20think%20you",
+     "aff": false
+    },
+    {
+     "type": "책",
+     "label": "The Scout Mindset",
+     "url": "https://search.kyobobook.co.kr/search?keyword=The%20Scout%20Mindset",
+     "aff": false
+    }
+   ]
+  },
+  {
+   "no": 178,
+   "date": "2027-01-26",
+   "kind": "릴스",
+   "title": "인생 3막이 제일 행복하다는 사람",
+   "keyword": "3막",
+   "gift": "인생 3막 준비 3",
+   "items": [
+    {
+     "type": "강연",
+     "label": "Life",
+     "url": "https://www.ted.com/search?q=Life",
+     "aff": false
+    }
+   ]
+  },
+  {
+   "no": 198,
+   "date": "2027-01-26",
+   "kind": "캐러셀",
+   "title": "컴퓨터에게 사람 말을 알아듣게 한 여자 🐛",
+   "keyword": "호퍼",
+   "gift": "호퍼식 일하는 법 3",
+   "items": []
+  },
+  {
+   "no": 179,
+   "date": "2027-01-27",
+   "kind": "릴스",
+   "title": "조용한 사람이 더 잘하는 순간",
+   "keyword": "내향",
+   "gift": "내향인의 일하는 법 3",
+   "items": [
+    {
+     "type": "책",
+     "label": "콰이어트",
+     "url": "https://search.kyobobook.co.kr/search?keyword=%EC%BD%B0%EC%9D%B4%EC%96%B4%ED%8A%B8",
+     "aff": false
+    },
+    {
+     "type": "강연",
+     "label": "The power of introverts",
+     "url": "https://www.ted.com/search?q=The%20power%20of%20introverts",
+     "aff": false
+    }
+   ]
+  },
+  {
+   "no": 199,
+   "date": "2027-01-27",
+   "kind": "캐러셀",
+   "title": "혼자 일하는 사람에게 AI는 초안 담당이에요 🤖",
+   "keyword": "AI부탁",
+   "gift": "AI 부탁 문장 모음",
+   "items": []
+  },
+  {
+   "no": 181,
+   "date": "2027-01-28",
+   "kind": "릴스",
+   "title": "틀렸을 때의 기분은 맞았을 때와 같다",
+   "keyword": "틀림",
+   "gift": "'틀려도 괜찮아' 연습 3",
+   "items": [
+    {
+     "type": "책",
+     "label": "Being Wrong",
+     "url": "https://search.kyobobook.co.kr/search?keyword=Being%20Wrong",
+     "aff": false
+    },
+    {
+     "type": "강연",
+     "label": "On being wrong",
+     "url": "https://www.ted.com/search?q=On%20being%20wrong",
+     "aff": false
+    }
+   ]
+  },
+  {
+   "no": 148,
+   "date": "2027-02-03",
+   "kind": "캐러셀",
+   "title": "연말·새해 혼자 떠나는 사람 손 ✈️",
+   "keyword": "혼여",
+   "gift": "혼여 출발 체크리스트",
+   "items": []
+  },
+  {
+   "no": 191,
+   "date": "2027-02-10",
+   "kind": "캐러셀",
+   "title": "직접 조립한 가구가 유난히 예뻐 보이는 이유 🔧",
+   "keyword": "이케아",
+   "gift": "이케아 효과 아이디어 4",
+   "items": []
+  },
+  {
+   "no": 172,
+   "date": "2027-02-14",
+   "kind": "릴스",
+   "title": "행복보다 의미를 찾는 법",
+   "keyword": "의미",
+   "gift": "의미의 네 기둥 체크",
+   "items": [
+    {
+     "type": "강연",
+     "label": "There",
+     "url": "https://www.ted.com/search?q=There",
+     "aff": false
+    }
+   ]
+  },
+  {
+   "no": 144,
+   "date": "2027-02-24",
+   "kind": "캐러셀",
+   "title": "첫 독립, 집 보러 다니는 중이라면 저장 필수 🏠",
+   "keyword": "첫집",
+   "gift": "계약 전 체크리스트",
+   "items": []
+  },
+  {
+   "no": 171,
+   "date": "2027-03-02",
+   "kind": "릴스",
+   "title": "'못 해'가 아니라 아직 못 해",
+   "keyword": "아직",
+   "gift": "성장 마인드셋 연습 3",
+   "items": [
+    {
+     "type": "강연",
+     "label": "The power of believing that you can improve",
+     "url": "https://www.ted.com/search?q=The%20power%20of%20believing%20that%20you%20can%20improve",
+     "aff": false
+    },
+    {
+     "type": "책",
+     "label": "마인드셋",
+     "url": "https://search.kyobobook.co.kr/search?keyword=%EB%A7%88%EC%9D%B8%EB%93%9C%EC%85%8B",
+     "aff": false
+    }
+   ]
+  },
+  {
+   "no": 177,
+   "date": "2027-03-03",
+   "kind": "릴스",
+   "title": "하기 싫은 일 5초 안에 시작하는 법",
+   "keyword": "5초",
+   "gift": "5초 법칙 쓰는 법",
+   "items": [
+    {
+     "type": "강연",
+     "label": "How to stop screwing yourself over",
+     "url": "https://www.ted.com/search?q=How%20to%20stop%20screwing%20yourself%20over",
+     "aff": false
+    },
+    {
+     "type": "책",
+     "label": "The 5 Second Rule",
+     "url": "https://search.kyobobook.co.kr/search?keyword=The%205%20Second%20Rule",
+     "aff": false
+    }
+   ]
+  },
+  {
+   "no": 167,
+   "date": "2027-03-07",
+   "kind": "릴스",
+   "title": "회의실에서 테이블에 앉으세요",
+   "keyword": "테이블",
+   "gift": "회의실 3원칙",
+   "items": [
+    {
+     "type": "강연",
+     "label": "Why we have too few women leaders",
+     "url": "https://www.ted.com/search?q=Why%20we%20have%20too%20few%20women%20leaders",
+     "aff": false
+    },
+    {
+     "type": "책",
+     "label": "린 인",
+     "url": "https://search.kyobobook.co.kr/search?keyword=%EB%A6%B0%20%EC%9D%B8",
+     "aff": false
+    }
+   ]
+  },
+  {
+   "no": 115,
+   "date": "2027-03-08",
+   "kind": "캐러셀",
+   "title": "회사를 키운 여성 창업가 5명의 한마디 ✨",
+   "keyword": "창업가",
+   "gift": "5명이 남긴 한마디 모음",
+   "items": []
+  },
+  {
+   "no": 166,
+   "date": "2027-03-09",
+   "kind": "릴스",
+   "title": "여자아이는 완벽하게 남자아이는 용감하게 키운다",
+   "keyword": "완벽",
+   "gift": "완벽주의 내려놓는 3가지",
+   "items": [
+    {
+     "type": "강연",
+     "label": "Teach girls bravery, not perfection",
+     "url": "https://www.ted.com/search?q=Teach%20girls%20bravery%2C%20not%20perfection",
+     "aff": false
+    }
+   ]
+  },
+  {
+   "no": 128,
+   "date": "2027-03-14",
+   "kind": "릴스",
+   "title": "한국 배우 최초 오스카를 받은 윤여정",
+   "keyword": "여정",
+   "gift": "윤여정 오스카 수상 정리본",
+   "items": []
+  },
+  {
+   "no": 193,
+   "date": "2027-03-20",
+   "kind": "캐러셀",
+   "title": "책 한 권이 나라의 법을 바꾼 이야기 🌿",
+   "keyword": "침묵의봄",
+   "gift": "레이첼 카슨 읽는 순서",
+   "items": []
+  }
+ ]
+}
